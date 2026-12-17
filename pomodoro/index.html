@@ -1,0 +1,64 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Pomodoro</title>
+  <link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><text y='.9em' font-size='90'>🍅</text></svg>" />
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body data-mode="focus">
+  <main class="app">
+    <header class="brand">
+      <span class="logo">🍅</span>
+      <h1>Pomodoro</h1>
+    </header>
+
+    <section class="card timer-card">
+      <nav class="modes" role="tablist">
+        <button class="mode" data-mode="focus" role="tab">Focus</button>
+        <button class="mode" data-mode="short" role="tab">Short break</button>
+        <button class="mode" data-mode="long" role="tab">Long break</button>
+      </nav>
+
+      <div class="dial">
+        <svg viewBox="0 0 200 200" aria-hidden="true">
+          <circle class="track" cx="100" cy="100" r="88" />
+          <circle class="progress" cx="100" cy="100" r="88" />
+        </svg>
+        <div class="dial-text">
+          <div id="time" class="time">25:00</div>
+          <div id="current-task" class="current-task">Pick a task below</div>
+        </div>
+      </div>
+
+      <div class="controls">
+        <button id="reset" class="icon-btn" title="Reset">↺</button>
+        <button id="start" class="start-btn">Start</button>
+        <button id="skip" class="icon-btn" title="Skip">⏭</button>
+      </div>
+
+      <div class="stats">
+        <span id="session-dots" class="dots"></span>
+        <span id="today-count">0 pomodoros today</span>
+      </div>
+    </section>
+
+    <section class="card todo-card">
+      <h2>Tasks</h2>
+      <form id="todo-form" class="todo-form" autocomplete="off">
+        <input id="todo-input" type="text" placeholder="What are you working on?" maxlength="120" />
+        <button type="submit" class="add-btn" aria-label="Add task">+</button>
+      </form>
+      <ul id="todo-list" class="todo-list"></ul>
+      <p id="empty" class="empty">No tasks yet. Add one above ✨</p>
+      <div class="todo-footer">
+        <span id="todo-count"></span>
+        <button id="clear-done" class="link-btn">Clear completed</button>
+      </div>
+    </section>
+  </main>
+
+  <script src="app.js"></script>
+</body>
+</html>
