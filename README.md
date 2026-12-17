@@ -5,8 +5,9 @@
 A simple, front-end only Pomodoro timer with a to-do list ([`pomodoro/`](pomodoro/)).
 Plain HTML/CSS/JS with no build step; tasks and stats are saved in `localStorage`.
 
-- 25 / 5 / 15 minute focus, short and long break modes (long break after 4 focus sessions)
+- Focus, short and long break modes (25 / 5 / 15 minutes, long break after 4 focus sessions by default; change them with the ⚙ button)
 - Click a task to make it the active one; finished focus sessions add a 🍅 to it
+- Drag tasks to reorder them (long-press, then drag, on touch screens)
 - A chime plays when a session ends; press **Space** to start or pause
 
 Live at https://hansenrl.github.io/misc/pomodoro/
